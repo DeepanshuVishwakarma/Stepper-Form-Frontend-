@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+}
+
+@layer components {
+  .field-underline {
+    @apply w-full border-0 border-b border-slate-300 bg-transparent px-0 py-2.5 text-sm outline-none transition-colors focus:border-primary-600 dark:border-slate-600 dark:focus:border-primary-500;
+  }
+
+  .field-label {
+    @apply mb-1 block text-xs font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400;
+  }
+}
